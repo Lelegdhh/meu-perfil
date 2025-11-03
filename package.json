@@ -1,18 +1,19 @@
 {
-  "name": "meu-perfil",
+  "name": "meu-perfil-api",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web"
+    "format": "prettier --write "
   },
   "dependencies": {
-    "expo": "~54.0.10",
-    "expo-status-bar": "~3.0.8",
-    "react": "19.1.0",
-    "react-native": "0.81.4"
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.18.2",
+    "mysql2": "^3.3.0",
+    "sequelize": "^6.32.1"
   },
-  "private": true
+  "devDependencies": {
+    "prettier": "^3.4.2"
+  }
 }
